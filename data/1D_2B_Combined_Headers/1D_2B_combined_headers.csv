@@ -1,0 +1,20 @@
+Section,Characteristic,Unit,KSP12-R
+QUICK TOOL CHANGE,Heading load,kN,270
+QUICK TOOL CHANGE,Number of dies,nr.,1D2B
+QUICK TOOL CHANGE,Cut-off diameter (600 N/mm2),mm,7.2
+QUICK TOOL CHANGE,Cut-off length (max.),mm,80
+QUICK TOOL CHANGE,Die kick-out (max),mm,60
+QUICK TOOL CHANGE,Punch knock-out (max.),mm,8.7
+QUICK TOOL CHANGE,Thread diameter (max.) 8.8–10.9,mm,M8/M6
+QUICK TOOL CHANGE,Self tapping screws,mm,7
+QUICK TOOL CHANGE,Thread length (max.),mm,57
+QUICK TOOL CHANGE,Speed Range up to (rpm),nr.,300
+QUICK TOOL CHANGE,Main motor,kW,15
+TOOL POCKET SIZE,Die Ø x L,mm,45x80
+TOOL POCKET SIZE,Punch (fixed) Ø x L,mm,35x116
+TOOL POCKET SIZE,Knife - Ø,mm,16
+TOOL POCKET SIZE,Quill - Ø,mm,20
+BOLTMAKER DIES,Thread roll die moving X Y Z,mm,101.6x60x20.64
+BOLTMAKER DIES,Thread roll die stationary X Y Z,mm,88.9x60x20.64
+BOLTMAKER DIES,Tamaños comparables,mm,W1015
+WEIGHTS,Net weight,kg,13000

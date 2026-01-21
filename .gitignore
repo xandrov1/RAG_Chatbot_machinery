@@ -1,0 +1,21 @@
+# Generated files - don't upload
+forming_heading.index
+chunks.pkl
+all_machines_long.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

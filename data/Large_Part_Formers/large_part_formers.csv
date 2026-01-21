@@ -1,0 +1,14 @@
+Section,Characteristic,Unit,SP670-AL,SP670-AS
+QUICK TOOL CHANGE,Heading load,KN,5500,6500
+QUICK TOOL CHANGE,Number of dies,No.,6,6
+QUICK TOOL CHANGE,Cut-off diameter (600 N/mm²),mm,33,33
+QUICK TOOL CHANGE,Cut-off length (max),mm,300,200
+QUICK TOOL CHANGE,Die kick-out (max),mm,40-240,160
+QUICK TOOL CHANGE,Punch knock-out (max),mm,62.5,62.5
+QUICK TOOL CHANGE,Speed Range up to (rpm)°,No.,80,100
+QUICK TOOL CHANGE,Main Motor,KW,150,150
+TOOL POCKET SIZE,Die - ØxL,mm,150x295,150x295
+TOOL POCKET SIZE,Punch (fixed) - ØxL,mm,120x235,120x260
+TOOL POCKET SIZE,Knife - Ø,mm,80,80
+TOOL POCKET SIZE,Quill - Ø,mm,112,112
+WEIGHTS,Net mass,Kg,115000,115000

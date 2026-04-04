@@ -26,7 +26,7 @@ This chatbot allows users to ask natural language questions about machine specif
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/xandrov1/rag-chatbot.git
+git clone https://github.com/xandrov1/RAG_Chatbot_machinery
 cd rag-chatbot
 ```
 
